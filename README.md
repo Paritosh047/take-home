@@ -15,6 +15,9 @@ npm test        # 39 tests: data cleaning, analysis, API (including pagination)
 npm run dev     # hot-reload page on :5173 (run `npm run serve` alongside for the API)
 ```
 
+**On Vercel:** import the repo as is. `vercel.json` builds the page into `dist/` and runs the
+same Express app as one serverless function (`api/index.js`) for every `/api/*` request.
+
 ## What the page shows
 
 Two tabs, so the morning view stays short.
