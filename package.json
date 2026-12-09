@@ -1,0 +1,29 @@
+{
+  "name": "service-usage-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Morning check: a dashboard an ops lead can act on, built from 30 days of service usage data.",
+  "scripts": {
+    "prestart": "npm install --no-audit --no-fund --loglevel=error",
+    "start": "vite build && node server/index.js",
+    "build": "vite build",
+    "serve": "node server/index.js",
+    "dev": "vite",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
